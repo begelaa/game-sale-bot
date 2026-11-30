@@ -343,10 +343,6 @@
     "original": 3199,
     "final": 639
   },
-  "steam-1370140": {
-    "original": 2999,
-    "final": 599
-  },
   "steam-493840": {
     "original": 2999,
     "final": 599
@@ -1122,5 +1118,17 @@
   "steam-1184370": {
     "original": 2799,
     "final": 559
+  },
+  "epic-2aa893533da449c7b146c72880a414b3": {
+    "original": 2599,
+    "final": 389
+  },
+  "steam-1507720": {
+    "original": 3499,
+    "final": 349
+  },
+  "steam-1179060": {
+    "original": 2999,
+    "final": 299
   }
 }
