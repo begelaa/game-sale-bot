@@ -1,99 +1,15 @@
 {
-  "steam-990080": {
-    "original": 4999,
-    "final": 499
-  },
-  "steam-1971870": {
-    "original": 3999,
-    "final": 599
-  },
-  "steam-356190": {
-    "original": 2999,
-    "final": 299
-  },
-  "steam-2950340": {
-    "original": 3499,
-    "final": 349
-  },
-  "steam-924970": {
-    "original": 2699,
-    "final": 269
-  },
-  "steam-1577120": {
-    "original": 5299,
-    "final": 529
-  },
-  "steam-2878600": {
-    "original": 2599,
-    "final": 259
-  },
-  "steam-431240": {
-    "original": 3999,
-    "final": 399
-  },
-  "steam-1924170": {
-    "original": 3399,
-    "final": 169
-  },
-  "steam-1496790": {
-    "original": 2699,
-    "final": 404
-  },
-  "steam-313690": {
-    "original": 3999,
-    "final": 399
-  },
-  "steam-405310": {
-    "original": 2698,
-    "final": 404
-  },
-  "steam-627270": {
-    "original": 3699,
-    "final": 369
-  },
-  "steam-315210": {
-    "original": 5999,
-    "final": 299
-  },
   "steam-1681430": {
     "original": 2999,
     "final": 299
-  },
-  "steam-829110": {
-    "original": 3999,
-    "final": 599
   },
   "steam-1611910": {
     "original": 3199,
     "final": 639
   },
-  "steam-818320": {
-    "original": 2999,
-    "final": 149
-  },
-  "steam-332310": {
-    "original": 2999,
-    "final": 299
-  },
-  "steam-881320": {
-    "original": 2999,
-    "final": 389
-  },
   "steam-1844380": {
     "original": 3199,
     "final": 639
-  },
-  "steam-840390": {
-    "original": 2999,
-    "final": 449
-  },
-  "steam-3877940": {
-    "original": 8499,
-    "final": 424
-  },
-  "steam-2258180": {
-    "original": 2999,
-    "final": 599
   },
   "epic-0b03664349b24b30be49a4bb34735493": {
     "original": 2999,
@@ -699,10 +615,6 @@
     "original": 2699,
     "final": 539
   },
-  "steam-2051120": {
-    "original": 3999,
-    "final": 599
-  },
   "steam-1259980": {
     "original": 3999,
     "final": 599
@@ -730,10 +642,6 @@
   "steam-3626490": {
     "original": 4599,
     "final": 229
-  },
-  "steam-1903130": {
-    "original": 2500,
-    "final": 250
   },
   "steam-1137300": {
     "original": 2899,
@@ -895,30 +803,6 @@
     "original": 8999,
     "final": 449
   },
-  "steam-2851810": {
-    "original": 8999,
-    "final": 449
-  },
-  "steam-2914930": {
-    "original": 8999,
-    "final": 449
-  },
-  "steam-2923930": {
-    "original": 8999,
-    "final": 449
-  },
-  "steam-2739180": {
-    "original": 8999,
-    "final": 449
-  },
-  "steam-2692760": {
-    "original": 8999,
-    "final": 449
-  },
-  "steam-2783380": {
-    "original": 8999,
-    "final": 449
-  },
   "steam-1462810": {
     "original": 4999,
     "final": 499
@@ -981,6 +865,18 @@
   },
   "steam-2610200": {
     "original": 8999,
+    "final": 449
+  },
+  "steam-571260": {
+    "original": 3999,
+    "final": 599
+  },
+  "steam-794580": {
+    "original": 2799,
+    "final": 419
+  },
+  "steam-916350": {
+    "original": 2999,
     "final": 449
   }
 }
