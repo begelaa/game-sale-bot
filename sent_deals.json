@@ -175,18 +175,6 @@
     "original": 2599,
     "final": 389
   },
-  "steam-604540": {
-    "original": 2699,
-    "final": 539
-  },
-  "steam-2436340": {
-    "original": 2999,
-    "final": 599
-  },
-  "steam-3626490": {
-    "original": 4599,
-    "final": 229
-  },
   "steam-1137300": {
     "original": 2899,
     "final": 289
@@ -630,5 +618,9 @@
   "steam-5010430": {
     "original": 4999,
     "final": 249
+  },
+  "steam-2387820": {
+    "original": 9999,
+    "final": 499
   }
 }
